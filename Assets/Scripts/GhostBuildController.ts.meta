@@ -1,0 +1,68 @@
+- !<AssetImportMetadata/3dbdfb72-69cc-44cc-89eb-ab8e74c6df0f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> dec928df-887b-4de8-a2ec-e2d0ef5863c8
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> dec928df-887b-4de8-a2ec-e2d0ef5863c8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 176e69b8-e7be-480a-ba27-06bd432d95d4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/176e69b8-e7be-480a-ba27-06bd432d95d4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: dc78c20e-6e0d-414e-93e8-13461f476169
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    body: false
+    guide: false
+    head: false
+    instruction: false
+    leftFoot: false
+    leftSupport: false
+    rightFoot: false
+    rightSupport: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - guide: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      leftFoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      rightFoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      leftSupport: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      rightSupport: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      body: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      head: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      instruction: !<reference.Text3D> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject guide
+    - // @input SceneObject leftFoot
+    - // @input SceneObject rightFoot
+    - // @input SceneObject leftSupport
+    - // @input SceneObject rightSupport
+    - // @input SceneObject body
+    - // @input SceneObject head
+    - // @input Component.Text3D instruction
